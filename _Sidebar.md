@@ -1,8 +1,8 @@
 [OverView]
 - [Introduction](Introduction)
-- [Android App Know-how]
+- [Android App Know-how](Android)
   - 
 
 - [Java Know-how]
   - Syntax
-    - [try-with-resources](JavaSyntax#try-with-resources)
+    - [try-with-resources](Java-Syntax#try-with-resources)
