@@ -1,8 +1,6 @@
 [OverView]
 - [Introduction](Introduction)
-- Android
-  - [Android](Android#)
-
+- [Android](Android)
+  - [Android Studio](Android#android-studio)
 - [Java](Java)
-  - Syntax
-    - [try-with-resources](Java#try-with-resources)
+  - [try-with-resources](Java#try-with-resources)
