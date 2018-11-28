@@ -28,7 +28,7 @@ JavaSE7 で try-with-resource 構文が追加されました。この構文を�
 
 また、JavaSE8 からは Stream API にも try-with-resource 構文が適用可能になりました。
 
-> via: [【Java】try-with-resources構文について](https://www.task-notes.com/entry/20150504/1430708400)
+> via: [【Java】try-with-resources構文について](https://www.task-notes.com/entry/20150504/1430708400)  
 > via: [Qiita try-with-resourcesでリソース解放されないパターン](https://qiita.com/nesheep5/items/6a68d862c5902e5994a4)
 
 ```java
