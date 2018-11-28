@@ -25,7 +25,9 @@ try {
     e.printStackTrace();
   }
 }
+```
 
+```java
 // after
 try (InputStream is = new InputStream(); String tmp = "";) {
   // do task
