@@ -25,7 +25,7 @@ Android Studio における JavaSE7, JavaSE8 を使用する際に必要とな�
 # try-with-resources
 
 JavaSE7 で [try-with-resource](https://docs.oracle.com/javase/jp/7/technotes/guides/language/try-with-resources.html) 構文が追加されました。
-- Android では minSdkVersion >= 19 で利用できます。
+- Android では [SDK Version 19 以上で利用できます(in Revision 22.6 comments)](https://developer.android.com/studio/releases/sdk-tools)。
 
 `try (...)`ブロック内でリソースを定義しておくと、例外発生時に tryブロックから抜ける前に(catchの前に) 自動的に確保したリソースの close() が呼ばれる事が保証されるため、スマートなコードになります。
 
