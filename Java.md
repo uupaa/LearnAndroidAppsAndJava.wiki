@@ -28,8 +28,7 @@ JavaSE7 で try-with-resource 構文が追加されました。この構文を�
 
 また、JavaSE8 からは Stream API にも try-with-resource 構文が適用可能になりました。
 
-> via: [【Java】try-with-resources構文について](https://www.task-notes.com/entry/20150504/1430708400)  
-> via: [Qiita try-with-resourcesでリソース解放されないパターン](https://qiita.com/nesheep5/items/6a68d862c5902e5994a4)
+> via: [【Java】try-with-resources構文について](https://www.task-notes.com/entry/20150504/1430708400)
 
 ```java
 // before
@@ -58,5 +57,30 @@ try (InputStream is = new InputStream(); String tmp = "";) {
   // do task
 } catch (IOException e) {
   e.printStackTrace();
+}
+```
+
+`try (...)` ブロックの中で変数宣言をせず、あるコンストラクタの結果を他のコンストラクタに与えると、リソースの開放漏れが発生するケースがあります。
+
+
+> via: [Qiita try-with-resourcesでリソース解放されないパターン](https://qiita.com/nesheep5/items/6a68d862c5902e5994a4)
+
+```java
+// 例外発生時に開放漏れが発生する書き方
+File file = new File("out.txt");
+
+try (PrintWriter pw = new PrintWriter(new BufferedWriter(new FileWriter(file)));) {
+  // do task
+}
+```
+
+```java
+// 例外発生時に開放漏れが発生しない望ましい書き方(個別に変数を用意する)
+File file = new File("out.txt");
+
+try (FileWriter    fw = new FileWriterWrapper(file);
+    BufferedWriter bw = new BufferedWriterWrapper(fw);
+    PrintWriter    pw = new PrintWriterWrapper(bw);) {
+  // do task
 }
 ```
