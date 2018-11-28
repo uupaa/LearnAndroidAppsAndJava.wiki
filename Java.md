@@ -30,5 +30,6 @@ try {
 try (InputStream is = new InputStream(); String tmp = "";) {
   // do task
 } catch (IOException e) {
+  e.printStackTrace();
 }
 ```
