@@ -24,9 +24,11 @@ Android Studio における JavaSE7, JavaSE8 を使用する際に必要とな�
 
 # try-with-resources
 
-JavaSE7 で [try-with-resource](https://docs.oracle.com/javase/jp/7/technotes/guides/language/try-with-resources.html) 構文が追加されました。この構文を利用すると、tryブロック内で例外が発生した際に、catchされる前に 自動的に close() が行われる事が保証されるため、よりスマートなコードになります。
+JavaSE7 で [try-with-resource](https://docs.oracle.com/javase/jp/7/technotes/guides/language/try-with-resources.html) 構文が追加されました。
 
-また、JavaSE8 からは Stream API にも try-with-resource 構文が適用可能になりました。
+`try (...)`ブロック内でリソースを定義しておくと、例外発生時に tryブロックから抜ける前に(catchの前に) 自動的に確保したリソースの close() が呼ばれる事が保証されます。つまりよりスマートなコードになります。
+
+JavaSE8 からは Stream API でも try-with-resource 構文が利用可能になりました。
 
 > via: [【Java】try-with-resources構文について](https://www.task-notes.com/entry/20150504/1430708400)
 
